@@ -1,4 +1,4 @@
-# jjdoctor.app · JJDoctor Medical Consultant AI (초안 v0.4.1 · 4개 언어)
+# jjdoctor.app · JJDoctor Medical Consultant AI (초안 v0.4.2 · 4개 언어)
 
 jjdoctor.kr의 "Medical Consultant AI" 버튼이 연결되는 환자용 사전 상담 사이트입니다. 디자인(떠 있는 흰색 헤더, 금색 코인 버튼, 민트 도트 배경, #236B45)과 문구 원칙은 jjdoctor.kr에 맞췄습니다. 서버 프로그램 없이 HTML/CSS/JS만으로 동작하므로, 이 폴더 안의 파일을 그대로 웹 호스팅의 루트(jjdoctor.app)에 올리면 됩니다.
 
